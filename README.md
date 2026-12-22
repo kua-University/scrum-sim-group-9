@@ -1,7 +1,7 @@
 # Scrum Simulation - Section B Group 9
 
 ## Product Goal
-(empty for now)
+Build a simple Student Task Tracker web prototype that lets students organize upcoming assignments, view tasks cleanly, and practice Agile Scrum collaboration using GitHub.
 
 ## Scrum Roles & Team Members
 - **Scrum Master / Developer:** Faris Ibrahim
